@@ -1,0 +1,22 @@
+
+Patient_ID,Age,Gender,Blood_Group,Disease,Blood_Pressure,Sugar_Level,BMI
+P001,25,Male,A+,None,120/80,90,22.5
+P002,45,Female,B+,Diabetes,140/90,180,29.1
+P003,35,Male,O+,Hypertension,150/95,110,27.4
+P004,60,Female,AB+,Diabetes,145/90,210,31.2
+P005,29,Male,O-,None,118/78,95,23.1
+P006,52,Female,A+,Heart Disease,160/100,150,30.5
+P007,40,Male,B-,Diabetes,135/85,165,28.0
+P008,32,Female,O+,Asthma,120/80,92,24.2
+P009,65,Male,AB+,Hypertension,155/95,130,26.8
+P010,23,Female,B+,None,110/70,85,21.5
+P011,48,Male,A-,Diabetes,145/90,190,29.8
+P012,55,Female,O+,Heart Disease,150/95,145,32.0
+P013,38,Male,B+,Asthma,125/80,100,25.0
+P014,70,Female,AB-,Hypertension,165/100,155,30.1
+P015,27,Male,O+,None,115/75,88,22.0
+P016,50,Female,A+,Diabetes,140/90,200,33.5
+P017,42,Male,B-,Hypertension,150/90,120,27.2
+P018,31,Female,O-,None,118/78,93,23.4
+P019,58,Male,AB+,Heart Disease,160/100,170,31.0
+P020,36,Female,A-,Asthma,122/80,98,24.8
